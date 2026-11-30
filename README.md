@@ -13,6 +13,7 @@ I enjoy exploring the technical foundations of games, developing tools, experime
 
 This portfolio showcases my journey across art and programming through personal projects, prototypes, and technical experiments.
 
+
 ## 🎮 Game Development
 
 *Selected game projects & prototypes.*
@@ -29,25 +30,30 @@ This portfolio showcases my journey across art and programming through personal 
       <a href="https://ghostinthemind.itch.io/verdun-the-last-line">View on itch.io</a>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/LiveDierepeater/NocteLudus">
-        <img src="ressources/games/NL_Thumbnail-ItchIo.png" width="250" alt="NocteLudus"/>
+      <a href="https://fictionmaster.itch.io/nocte-ludus">
+        <img src="ressources/games/NL_Thumbnail-ItchIo.png" width="250" alt="Nocte Ludus"/>
       </a>
       <br/>
-      <b>NocteLudus</b>
+      <b>Nocte Ludus</b>
       <br/>
+      <a href="https://fictionmaster.itch.io/nocte-ludus">View on itch.io</a>
+      ·
       <a href="https://github.com/LiveDierepeater/NocteLudus">View Repository</a>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/LiveDierepeater/Go-Rent-Due">
+      <a href="https://fictionmaster.itch.io/go-rent-due">
         <img src="ressources/games/GRD_Thumbnail-ItchIo.png" width="250" alt="Go-Rent-Due"/>
       </a>
       <br/>
       <b>Go-Rent-Due</b>
       <br/>
+      <a href="https://fictionmaster.itch.io/go-rent-due">View on itch.io</a>
+      ·
       <a href="https://github.com/LiveDierepeater/Go-Rent-Due">View Repository</a>
     </td>
   </tr>
 </table>
+
 
 ## 🛠️ Tools & Software Development
 
