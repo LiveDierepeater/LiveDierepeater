@@ -4,7 +4,8 @@ Here, I would like to demonstrate that I am not afraid to venture into new areas
 
 ### Games (Prototypes)
 #### [Verdun: The Last Line](https://ghostinthemind.itch.io/verdun-the-last-line)
-![Thumbnail VTTL](ressources/games/VTLL_Itch-Thumbnail_lq.gif)
+<img src="ressources/games/VTLL_Itch-Thumbnail_lq.gif" alt="Thumbnail VTTL" width="200" />
+
 #### [NocteLudus](https://github.com/LiveDierepeater/NocteLudus)
 #### [Go-Rent-Due](https://github.com/LiveDierepeater/Go-Rent-Due)
 
