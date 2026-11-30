@@ -69,8 +69,6 @@ I enjoy developing custom tools to solve specific production
 challenges, streamline repetitive tasks, and improve the efficiency
 of artistic workflows.
 
-My background in 3D environment art allows me to approach tool
-development from both an artistic and a technical perspective.
 
 <table>
   <tr>
