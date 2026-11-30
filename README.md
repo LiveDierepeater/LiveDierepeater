@@ -7,7 +7,10 @@ Here, I would like to demonstrate that I am not afraid to venture into new areas
 <img src="ressources/games/VTLL_Itch-Thumbnail_lq.gif" alt="Thumbnail VTTL" width="200" />
 
 #### [NocteLudus](https://github.com/LiveDierepeater/NocteLudus)
+<img src="ressources/games/NL_Thumbnail-ItchIo.png" alt="Thumbnail NL" width="200" />
+
 #### [Go-Rent-Due](https://github.com/LiveDierepeater/Go-Rent-Due)
+<img src="ressources/games/GRD_Thumbnail-ItchIo.png" alt="Thumbnail GRD" width="200" />
 
 ### Software Development
 #### Unreal Engine LevelNotes-Plugin
