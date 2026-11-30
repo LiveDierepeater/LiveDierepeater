@@ -63,7 +63,6 @@ This portfolio showcases my journey across art and programming through personal 
 ### Unreal Engine — LevelNotes
 
 ![Status](https://img.shields.io/badge/Status-Work_in_Progress-E5A50A?style=flat-square)
-![Type](https://img.shields.io/badge/Type-Unreal_Engine_Plugin-555555?style=flat-square)
 
 **LevelNotes** is an Unreal Engine plugin designed to create,
 manage, and track contextual notes directly within levels,
@@ -142,20 +141,31 @@ of artistic workflows.
 
 *Technical experiments and projects focused on understanding the systems behind games.*
 
+
 ### Ray-Tracing Experiments
 
-Exploring rendering techniques and computer graphics through practical experimentation.
+An exploration of **ray tracing** and the fundamental
+principles behind image synthesis, light transport, and
+rendering algorithms.
 
-<a href="https://www.youtube.com/watch?v=Hi-iCB5TDUA">
-  <img src="https://img.youtube.com/vi/Hi-iCB5TDUA/0.jpg" width="360" alt="Ray-Tracing Demonstration"/>
-</a>
+<table>
+  <tr>
+    <td align="center">
+      <video src="https://github.com/user-attachments/assets/5d502f3a-e89a-4a8a-a76e-c5b634d1310c"
+             width="800"
+             controls>
+      </video>
+      <br/>
+      <b>Ray-Tracing — Rendering Showcase</b>
+      <br/>
+    </td>
+  </tr>
+</table>
 
-[Source Code](https://github.com/LiveDierepeater/RayTracing) · [Watch Demonstration](https://www.youtube.com/watch?v=Hi-iCB5TDUA)
 
 ### RanV — Experimental Game Engine
 
 A personal learning project focused on understanding game engine architecture, internal systems, and their relationships.
-
 The project is intended as an educational exploration rather than a production-ready engine.
 
 [View Repository](https://github.com/LiveDierepeater/RanV)
