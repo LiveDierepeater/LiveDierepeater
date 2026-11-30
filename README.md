@@ -1,24 +1,90 @@
-## Welcome to my GitHub!
 
-Here, I would like to demonstrate that I am not afraid to venture into new areas (as a programmer), even though my roots lie in 3D environment art.
+<h1 align="center">Welcome to my GitHub!</h1>
 
-### Games (Prototypes)
-#### [Verdun: The Last Line (Itch.io)](https://ghostinthemind.itch.io/verdun-the-last-line)
-<img src="ressources/games/VTLL_Itch-Thumbnail_lq.gif" alt="Thumbnail VTTL" width="200" />
+<p align="center">
+  <b>3D Environment Art · Game Development · Software Development</b>
+</p>
 
-#### [NocteLudus (Repository)](https://github.com/LiveDierepeater/NocteLudus)
-<img src="ressources/games/NL_Thumbnail-ItchIo.png" alt="Thumbnail NL" width="200" />
+---
 
-#### [Go-Rent-Due (Repository)](https://github.com/LiveDierepeater/Go-Rent-Due)
-<img src="ressources/games/GRD_Thumbnail-ItchIo.png" alt="Thumbnail GRD" width="200" />
+My background is in **3D environment art**, but my curiosity extends far beyond the visual side of game development.
 
-### Software Development
-#### Unreal Engine LevelNotes-Plugin
-#### Maya Foliage Tool & Custom Toolbox
-#### [Ray-Tracing Experiments (Repository)](https://github.com/LiveDierepeater/RayTracing)
-[![Ray-Tracing Experiments YT-Video](https://img.youtube.com/vi/Hi-iCB5TDUA/0.jpg)](https://www.youtube.com/watch?v=Hi-iCB5TDUA)
+I enjoy exploring the technical foundations of games, developing tools, experimenting with rendering techniques, and understanding how game engines work under the hood.
 
-_click to see youtube-video_
+This portfolio showcases my journey across art and programming through personal projects, prototypes, and technical experiments.
 
-#### [RanV (Game Engine)](https://github.com/LiveDierepeater/RanV)
-This project helped me better understand the architecture of a game engine and its contents. It's not in any way a presentable or finished software!
+## 🎮 Game Development
+
+*Selected game projects & prototypes.*
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://ghostinthemind.itch.io/verdun-the-last-line">
+        <img src="ressources/games/VTLL_Itch-Thumbnail_lq.gif" width="250" alt="Verdun: The Last Line"/>
+      </a>
+      <br/>
+      <b>Verdun: The Last Line</b>
+      <br/>
+      <a href="https://ghostinthemind.itch.io/verdun-the-last-line">View on itch.io</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/LiveDierepeater/NocteLudus">
+        <img src="ressources/games/NL_Thumbnail-ItchIo.png" width="250" alt="NocteLudus"/>
+      </a>
+      <br/>
+      <b>NocteLudus</b>
+      <br/>
+      <a href="https://github.com/LiveDierepeater/NocteLudus">View Repository</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/LiveDierepeater/Go-Rent-Due">
+        <img src="ressources/games/GRD_Thumbnail-ItchIo.png" width="250" alt="Go-Rent-Due"/>
+      </a>
+      <br/>
+      <b>Go-Rent-Due</b>
+      <br/>
+      <a href="https://github.com/LiveDierepeater/Go-Rent-Due">View Repository</a>
+    </td>
+  </tr>
+</table>
+
+## 🛠️ Tools & Software Development
+
+*Exploring the intersection of artistic workflows and software development.*
+
+### Unreal Engine — LevelNotes
+
+Custom plugin development for Unreal Engine.
+
+### Maya — Foliage Tool & Custom Toolbox
+
+Tool development for 3D art workflows within Autodesk Maya.
+
+## ⚙️ Graphics & Engine Programming
+
+*Technical experiments and projects focused on understanding the systems behind games.*
+
+### Ray-Tracing Experiments
+
+Exploring rendering techniques and computer graphics through practical experimentation.
+
+<a href="https://www.youtube.com/watch?v=Hi-iCB5TDUA">
+  <img src="https://img.youtube.com/vi/Hi-iCB5TDUA/0.jpg" width="360" alt="Ray-Tracing Demonstration"/>
+</a>
+
+[Source Code](https://github.com/LiveDierepeater/RayTracing) · [Watch Demonstration](https://www.youtube.com/watch?v=Hi-iCB5TDUA)
+
+### RanV — Experimental Game Engine
+
+A personal learning project focused on understanding game engine architecture, internal systems, and their relationships.
+
+The project is intended as an educational exploration rather than a production-ready engine.
+
+[View Repository](https://github.com/LiveDierepeater/RanV)
+
+---
+
+<p align="center">
+  <i>Bridging the gap between art and technology.</i>
+</p>
