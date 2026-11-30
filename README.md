@@ -1,16 +1,14 @@
-## Hi there 👋
+## Welcome to my GitHub!
 
-<!--
-**LiveDierepeater/LiveDierepeater** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Here, I would like to showcase projects that demonstrate my agility and show that I am not afraid to venture into new areas, even though my roots lie in 3D environment art.
 
-Here are some ideas to get you started:
+### Games (Prototypes)
+#### [NocteLudus (FP-Horror)](https://github.com/LiveDierepeater/NocteLudus)
+#### [Go-Rent-Due ("Overcooked" like RTS)](https://github.com/LiveDierepeater/Go-Rent-Due)
+#### [ThunderOfSteel (Basic structures for an RTS)](https://github.com/LiveDierepeater/ThunderOfSteel)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Software Development
+#### Unreal Engine LevelNotes-Plugin
+#### Maya Foliage Tool & Custom Toolbox
+#### [Ray-Tracing Experiment](https://github.com/LiveDierepeater/RayTracing)
+#### [RanV (Game Engine)](https://github.com/LiveDierepeater/RanV)
