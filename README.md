@@ -1,11 +1,12 @@
 ## Welcome to my GitHub!
 
-Here, I would like to showcase projects that demonstrate my agility and show that I am not afraid to venture into new areas, even though my roots lie in 3D environment art.
+Here, I would like to demonstrate that I am not afraid to venture into new areas (as a programmer), even though my roots lie in 3D environment art.
 
 ### Games (Prototypes)
+#### [Verdun: The Last Line](https://ghostinthemind.itch.io/verdun-the-last-line)
+![Thumbnail VTTL](ressources/games/VTLL_Itch-Thumbnail_lq.gif)
 #### [NocteLudus](https://github.com/LiveDierepeater/NocteLudus)
 #### [Go-Rent-Due](https://github.com/LiveDierepeater/Go-Rent-Due)
-#### [Verdun: The Last Line](https://ghostinthemind.itch.io/verdun-the-last-line)
 
 ### Software Development
 #### Unreal Engine LevelNotes-Plugin
