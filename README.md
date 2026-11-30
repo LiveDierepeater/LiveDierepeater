@@ -169,9 +169,3 @@ A personal learning project focused on understanding game engine architecture, i
 The project is intended as an educational exploration rather than a production-ready engine.
 
 [View Repository](https://github.com/LiveDierepeater/RanV)
-
----
-
-<p align="center">
-  <i>Bridging the gap between art and technology.</i>
-</p>
