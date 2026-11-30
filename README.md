@@ -55,6 +55,7 @@ This portfolio showcases my journey across art and programming through personal 
 </table>
 
 
+
 ## 🛠️ Tools & Software Development
 
 *Exploring the intersection of artistic workflows and software development.*
@@ -63,9 +64,47 @@ This portfolio showcases my journey across art and programming through personal 
 
 Custom plugin development for Unreal Engine.
 
-### Maya — Foliage Tool & Custom Toolbox
+### Autodesk Maya — Custom Tools
 
-Tool development for 3D art workflows within Autodesk Maya.
+I enjoy developing custom tools to solve specific production
+challenges, streamline repetitive tasks, and improve the efficiency
+of artistic workflows.
+
+My background in 3D environment art allows me to approach tool
+development from both an artistic and a technical perspective.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <b>Foliage Spline Tool</b>
+    </td>
+    <td align="center" width="50%">
+      <b>Custom Maya Toolbox</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="ressources/tools/FoliageSplineTool.gif"
+           width="400"
+           alt="Foliage Spline Tool Demonstration"/>
+    </td>
+    <td align="center" width="50%">
+      <video src="https://github.com/user-attachments/assets/DEINE-VIDEO-ID"
+             width="400"
+             controls>
+      </video>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <i>Foliage placement workflow</i>
+    </td>
+    <td align="center">
+      <i>Workflow &amp; productivity tools</i>
+    </td>
+  </tr>
+</table>
+
 
 ## ⚙️ Graphics & Engine Programming
 
