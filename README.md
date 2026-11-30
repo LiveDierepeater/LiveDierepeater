@@ -59,9 +59,44 @@ This portfolio showcases my journey across art and programming through personal 
 
 *Exploring the intersection of artistic workflows and software development.*
 
+
 ### Unreal Engine — LevelNotes
 
-Custom plugin development for Unreal Engine.
+![Status](https://img.shields.io/badge/Status-Work_in_Progress-E5A50A?style=flat-square)
+![Type](https://img.shields.io/badge/Type-Unreal_Engine_Plugin-555555?style=flat-square)
+
+**LevelNotes** is an Unreal Engine plugin designed to create,
+manage, and track contextual notes directly within levels,
+keeping feedback and production tasks close to where they matter.
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="ressources/tools/LevelNotesTool.gif"
+           width="800"
+           alt="LevelNotes Plugin Demonstration"/>
+      <br/>
+      <b>LevelNotes — Development Showcase</b>
+      <br/>
+      <i>Contextual in-editor notes and level-specific feedback</i>
+    </td>
+  </tr>
+</table>
+
+#### Design Philosophy
+
+Version control compatibility is a core design requirement
+from the outset. The goal is to ensure that notes remain
+reliable across revisions and can be integrated into
+collaborative production environments.
+
+#### Future Development
+
+Once the core functionality has been established and validated,
+I would like to explore integrations with external project
+management platforms such as Trello, bridging the gap between
+in-editor feedback and production tracking.
+
 
 ### Autodesk Maya — Custom Tools
 
