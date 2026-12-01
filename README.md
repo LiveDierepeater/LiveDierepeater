@@ -128,7 +128,7 @@ of artistic workflows.
   </tr>
   <tr>
     <td align="center">
-      <i>Foliage placement workflow</i>
+      <i>Foliage assembling workflow</i>
     </td>
     <td align="center">
       <i>Workflow &amp; productivity tools</i>
