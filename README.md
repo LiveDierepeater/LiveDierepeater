@@ -55,6 +55,33 @@ This portfolio showcases my journey across art and programming through personal 
 
 
 
+<br/>
+
+<div align="center">
+
+  <h3>Explore More of My Games</h3>
+
+  <p>
+    Discover more of my game projects, playable prototypes,
+    and creative experiments on itch.io.
+  </p>
+
+  <a href="https://livedierepeater.itch.io">
+    <img src="https://img.shields.io/badge/View_Itch.io_Profile-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white"
+         alt="View Itch.io Profile"
+         height="35"/>
+  </a>
+
+  <p>
+    <sub><i>From early concepts to playable experiences.</i></sub>
+  </p>
+
+</div>
+
+<br/>
+
+
+
 ## 🛠️ Tools & Software Development
 
 *Exploring the intersection of artistic workflows and software development.*
